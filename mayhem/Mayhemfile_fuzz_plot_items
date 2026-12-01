@@ -1,0 +1,11 @@
+project: savantenvs/implot3d
+target: fuzz-plot-items
+
+cmds:
+  - cmd: /mayhem/fuzz_plot_items
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-plot-items/testsuite
