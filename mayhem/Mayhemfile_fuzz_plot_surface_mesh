@@ -1,0 +1,11 @@
+project: savantenvs/implot3d
+target: fuzz-plot-surface-mesh
+
+cmds:
+  - cmd: /mayhem/fuzz_plot_surface_mesh
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-plot-surface-mesh/testsuite

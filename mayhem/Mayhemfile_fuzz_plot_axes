@@ -1,0 +1,11 @@
+project: savantenvs/implot3d
+target: fuzz-plot-axes
+
+cmds:
+  - cmd: /mayhem/fuzz_plot_axes
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-plot-axes/testsuite
